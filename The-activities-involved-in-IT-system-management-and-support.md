@@ -1,6 +1,3 @@
-Welcome to the Unit-20-A1-Lewis-T wiki!
-
-The activities involved in IT system management and support.
 
 Managing and supporting IT systems encompasses a diverse array of tasks dedicated to preserving the seamless functionality of an organization's information technology infrastructure. These endeavours are pivotal for upholding the dependability, safeguarding, and optimal performance of IT systems. Here are several fundamental tasks integral to the domain of IT system management and support:
 
