@@ -26,6 +26,7 @@ Managing and supporting IT systems encompasses a diverse array of tasks dedicate
 12. Disaster recovery planning, Is a structured and strategic approach to prepare an organization for the potential loss of data, systems, or infrastructure in the event of a disaster, whether natural (e.g., earthquakes, hurricanes, floods) or human-made (e.g., cyberattacks, hardware failures).
 
 
+
 P2. Explain the tools and systems that can be used to assist with it system management and support activities.
 
 M1. Justify the use of activities and tools to manage and support an it system.
