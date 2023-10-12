@@ -1,1 +1,20 @@
-The tools and systems that can be used to assist with it system management and support activities.
+Access controls:
+Mandatory Access Control (MAC)
+
+Role-Based Access Control (RBAC)
+
+Discretionary Access Control (DAC)
+
+Antivirus:
+
+Firewall:
+
+IT security policy:
+
+Software license:
+
+Drive imaging:
+
+Software tools:
+
+Drive mappimg:
