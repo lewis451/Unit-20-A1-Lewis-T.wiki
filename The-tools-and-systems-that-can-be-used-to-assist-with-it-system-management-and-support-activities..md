@@ -12,12 +12,15 @@ Firewall: This will block all potentially dangerous incoming and outgoing networ
 
 IT security policy: This is a document which states the rules, expectations and overall approach that a organization uses. This ensures that the organization uses to maintain confidentiality and integrity of its data.
 
-Software license:
+Software licensing governs how your business can use the software it purchases or uses. The software should have a license agreement which explains what you can and cant do with it.
 
-Drive imaging:
+Drive imaging involves making an exact copy of a hard drive, resulting in a compressed file, often saved as an ISO file, and then storing this archive on a different drive. It's similar to creating a .zip file for your entire drive. Which can be useful if a major error occurs and the computer can't be recovered so you can revert it back using the backup.
 
 Software tools: 
 
+A remote desktop software would be ideal so the technicians can fix simple errors without having to go to the computer in person meaning they can fix more issues faster and easier.
+
+VNC software could be useful for people who have to work at home and if they can connect to the server they can use the virtual machine to be able to do what they would normally be able to while at work. Using the VNC software for a lot of people may slow down the server or other virtual machines so it shouldn't be used by everyone at one time.
 automatic backup tools:
 
 password management tools.
