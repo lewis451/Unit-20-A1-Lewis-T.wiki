@@ -4,7 +4,7 @@ Mandatory Access Control (MAC) is a security system designed to regulate and res
 
 Role-Based Access Control (RBAC) is the idea of assigning specific roles to members of the organization so they can only use tools etc which are in that role in the company. This is a lot easier than adding each permission to new users.
 
-Discretionary Access Control (DAC)
+Discretionary Access Control (DAC) is a security principle that lets resource owners decide who can access their resources. They can specify which users or groups can do things like read, write, or execute actions on their resources. This is usually done using Access Control Lists. DAC is flexible but can get complex especially in large systems but is great for many common systems.  
 
 Antivirus:
 
@@ -18,4 +18,6 @@ Drive imaging:
 
 Software tools: 
 
-Drive mappimg:
+automatic backup tools:
+
+password management tools.
