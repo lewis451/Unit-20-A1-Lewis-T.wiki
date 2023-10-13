@@ -6,11 +6,11 @@ Role-Based Access Control (RBAC) is the idea of assigning specific roles to memb
 
 Discretionary Access Control (DAC) is a security principle that lets resource owners decide who can access their resources. They can specify which users or groups can do things like read, write, or execute actions on their resources. This is usually done using Access Control Lists. DAC is flexible but can get complex especially in large systems but is great for many common systems.  
 
-Antivirus:
+Antivirus: This detects and will prevent 99% of all malicious attacks or software etc. It will have to be updated a lot so more modern viruses/malicious software wont be able to get through the gaps in protection in previous versions. It will also be a good idea to have automatic scan on so it will scan all new files which are downloaded from the internet or from external storage devices etc.
 
-Firewall:
+Firewall: This will block all potentially dangerous incoming and outgoing network traffic. Depending on the security policies of the organization it will also filter out things based on the security policy.
 
-IT security policy:
+IT security policy: This is a document which states the rules, expectations and overall approach that a organization uses. This ensures that the organization uses to maintain confidentiality and integrity of its data.
 
 Software license:
 
