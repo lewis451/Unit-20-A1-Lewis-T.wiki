@@ -17,13 +17,13 @@ Managing and supporting IT systems encompasses a diverse array of tasks dedicate
 
 8. Capacity Planning, Is a strategic management process used to ensure that an organization's resources, such as IT infrastructure, equipment, workforce, and facilities, are optimally utilized and can meet current and future demands efficiently. It involves forecasting future needs, making informed decisions, and allocating resources effectively to prevent underutilization or overutilization of resources. Capacity planning is particularly important in IT, manufacturing, and service industries where resource management plays a crucial role in delivering services or products. This can help with the future need of a organization but nobody knows exactly what the future will be so anything can happen so this is still useful but can lead to preparing for something which isn't gonna happen it is justified but needs to be used carefully.
 
-9. Performance tuning, Is optimizing the performance of a computer system, software application, or network to ensure it runs as efficiently and effectively as possible
+9. Performance tuning, Is optimizing the performance of a computer system, software application, or network to ensure it runs as efficiently and effectively as possible. This will help with keeping electricity bills down and getting the most efficient and effective running of the hardware so it is justified. 
 
-10. Asset management, Is a systematic approach to acquiring, tracking, maintaining, and optimizing an organization's physical and digital assets throughout their lifecycle
+10. Asset management, Is a systematic approach to acquiring, tracking, maintaining, and optimizing an organization's physical and digital assets throughout their lifecycle. This will help keep modern equipment well maintained and performing correctly and older equipment moved into storage or a less important role so it isn't needed as much this is justified.
 
-11. End user support, Is to troubleshoot problems, and ensure that technology systems and services are functioning as expected. 
+11. End user support, Is to troubleshoot problems, and ensure that technology systems and services are functioning as expected. This will help fix issues faster and more effectively so making end user support as best it can be will help fix any system that has any fault so it is more than justified.  
 
 12. Disaster recovery planning, Is a structured and strategic approach to prepare an organization for the potential loss of data, systems, or infrastructure in the event of a disaster, whether natural (e.g., earthquakes, hurricanes, floods) or human-made (e.g., cyberattacks, hardware failures).
-
+In some areas on the planet natural disaster are more or less no existent however human made ones can be anywhere so this makes this quite important this is justified.
 
 
