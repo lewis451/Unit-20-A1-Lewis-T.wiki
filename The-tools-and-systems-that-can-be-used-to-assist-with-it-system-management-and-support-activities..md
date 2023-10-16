@@ -6,15 +6,17 @@ Role-Based Access Control (RBAC) is the idea of assigning specific roles to memb
 
 Discretionary Access Control (DAC) is a security principle that lets resource owners decide who can access their resources. They can specify which users or groups can do things like read, write, or execute actions on their resources. This is usually done using Access Control Lists. DAC is flexible but can get complex especially in large systems but is great for many common systems.  
 
-Antivirus: This detects and will prevent 99% of all malicious attacks or software etc. It will have to be updated a lot so more modern viruses/malicious software wont be able to get through the gaps in protection in previous versions. It will also be a good idea to have automatic scan on so it will scan all new files which are downloaded from the internet or from external storage devices etc.
+Every type of access control is justified as all of them basically male it so people can only access what they need for their role in the organization.
 
-Firewall: This will block all potentially dangerous incoming and outgoing network traffic. Depending on the security policies of the organization it will also filter out things based on the security policy.
+Antivirus: This detects and will prevent 99% of all malicious attacks or software etc. It will have to be updated a lot so more modern viruses/malicious software wont be able to get through the gaps in protection in previous versions. It will also be a good idea to have automatic scan on so it will scan all new files which are downloaded from the internet or from external storage devices etc. Antivirus a must have for anyone or any organization a strong antivirus can protect from most viruses and malicious attacks so more than justified to have. 
 
-IT security policy: This is a document which states the rules, expectations and overall approach that a organization uses. This ensures that the organization uses to maintain confidentiality and integrity of its data.
+Firewall: This will block all potentially dangerous incoming and outgoing network traffic. Depending on the security policies of the organization it will also filter out things based on the security policy. Similar to the antivirus but only blocks them harmful things from online mainly so justified.
 
-Software licensing governs how your business can use the software it purchases or uses. The software should have a license agreement which explains what you can and cant do with it.
+IT security policy: This is a document which states the rules, expectations and overall approach that a organization uses. This ensures that the organization uses to maintain confidentiality and integrity of its data. This will make sure that the employees wont knowingly compromise the organization but will not protect against threats in the system.  
 
-Drive imaging involves making an exact copy of a storage device, resulting in a compressed file, often saved as an ISO file, and then storing this archive on a different drive. It's similar to creating a .zip file for your entire drive. Which can be useful if a major error occurs and the computer can't be recovered so you can revert it back using the backup.
+Software licensing governs how your business can use the software it purchases or uses. The software should have a license agreement which explains what you can and cant do with it. This is useful as it clearly states what people can and cant use software the company purchases for so justified.
+
+Drive imaging involves making an exact copy of a storage device, resulting in a compressed file, often saved as an ISO file, and then storing this archive on a different drive. It's similar to creating a .zip file for your entire drive. Which can be useful if a major error occurs and the computer can't be recovered so you can revert it back using the backup. This is a amazing failsafe against malware, ransomware and basically any malicious content as it just reverts the storage device back to how it was previously so justified.
 
 Software tools: 
 
@@ -24,3 +26,5 @@ VNC software could be useful for people who have to work at home and if they can
 automatic backup tools:
 
 Password management tools: These would be useful for everyone as most people will not be able to remember every password they made especially if it is complicated. So this piece of software will store them so you only need to remember the password for the software to access all the passwords.
+
+All of these software tools just make things more efficient and for easier ease of use like the VNC software so people for example with covid or during the lockdown could still do their job relatively well but not as well as doing it at their place of work. The remote desktop will make fixing simple errors a lot faster and password management tools make it so they cant forget passwords as easy.
