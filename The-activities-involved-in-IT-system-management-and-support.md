@@ -1,13 +1,13 @@
 
-Managing and supporting IT systems encompasses a diverse array of tasks dedicated to preserving the seamless functionality of an organization's information technology infrastructure. These endeavours are pivotal for upholding the dependability, safeguarding, and optimal performance of IT systems. Here are several fundamental tasks integral to the domain of IT system management and support:
+Managing and supporting IT systems encompasses a diverse array of tasks dedicated to preserving the seamless functionality of an organization's information technology infrastructure. These endeavors are pivotal for upholding the dependability, safeguarding, and optimal performance of IT systems. Here are several fundamental tasks integral to the domain of IT system management and support:
 
-1. System monitoring is the process of continuously observing and analysing the performance, health and behaviour of a computer system, network or any other IT infrastructure. 
+1. System monitoring is the process of continuously observing and analyzing the performance, health and behavior of a computer system, network or any other IT infrastructure. This is justified as it is used for making sure that the computer systems are running optimally and aren't being bogged down by programs in the background which could end up being malicious therefore would need to be fixed.
 
-2. Security management, Is the systematic approach and set of practices employed by organizations to protect their information, assets, and resources from a wide range of threats, risks, and vulnerabilities. It encompasses strategies, policies, procedures, and technologies that collectively aim to safeguard an organization's data, systems, infrastructure, and people.
+2. Security management, Is the systematic approach and set of practices employed by organizations to protect their information, assets, and resources from a wide range of threats, risks, and vulnerabilities. It encompasses strategies, policies, procedures, and technologies that collectively aim to safeguard an organization's data, systems, infrastructure, and people. This is justified as it significantly helps protect vital information and data from many threats and possible vulnerabilities.
  
-3. User account management, Is the processes and activities involved in creating, modifying, maintaining, and securing user accounts on a network, computer, or online service.
+3. User account management, Is the processes and activities involved in creating, modifying, maintaining, and securing user accounts on a network, computer, or online service. This is justified as it keeps people in the area they need to be for their job and prevents people from breaking into one of the accounts and possibly stealing vital information
 
-4. Backup and recovery, Is a fundamental processes in information technology and data management that involve creating copies of data and systems to safeguard against data loss and enable the restoration of data and systems in the event of data corruption, hardware failures, human errors, or disasters. Here's an overview of backup and recovery.
+4. Backup and recovery, Is a fundamental processes in information technology and data management that involve creating copies of data and systems to safeguard against data loss and enable the restoration of data and systems in the event of data corruption, hardware failures, human errors, or disasters. Here's an overview of backup and recovery. This is justified as it helps against people who have been infected by ransom wear so they will would to pay to be able to access it again but with a backup you can restore it more or less instantly.
 
 5. Patch and Update management, Is the process of identifying, applying, and managing software patches and updates to keep computer systems, software applications, and devices secure, up-to-date, and functioning optimally. This process is crucial for maintaining the security and stability of IT environments.
 
@@ -27,4 +27,3 @@ Managing and supporting IT systems encompasses a diverse array of tasks dedicate
 
 
 
-P2. Explain the tools and systems that can be used to assist with it system management and support activities.
